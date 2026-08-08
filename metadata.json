@@ -1,0 +1,6 @@
+{
+  "name": "VPN Shield Pro",
+  "description": "Professional high-speed VPN with one-tap connect, ultra-low latency global servers, and real-time security telemetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
